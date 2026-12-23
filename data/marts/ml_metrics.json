@@ -1,9 +1,9 @@
 {
-  "periode_test": "2025-01 → 2026-09",
-  "nb_observations_test": 3105,
-  "mae_xgboost_pts": 4.7,
-  "mae_mois_precedent_pts": 5.68,
-  "mae_moyenne_3_mois_pts": 5.39,
+  "periode_test": "2025-01 → 2026-11",
+  "nb_observations_test": 3294,
+  "mae_xgboost_pts": 4.87,
+  "mae_mois_precedent_pts": 5.88,
+  "mae_moyenne_3_mois_pts": 5.56,
   "importance_variables": {
     "lag_1": 0.288,
     "roll_12": 0.125,
